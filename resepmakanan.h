@@ -3,18 +3,15 @@
 #include "kategori.h"
 using namespace std;
 #include <iostream>
-
-// Node Relation (Jembatan MLL 1 ke ElmBahan milik MLL 2)
+)
 struct ElmRelasi {
-    float jumlah;         // Pengali dari satuanDasar (Contoh: 1.5)
-    ElmBahan* toBahan;    // Menunjuk langsung ke node ElmBahan di ListKategori
+    float jumlah;
+    ElmBahan* toBahan;
     ElmRelasi* next;
 };
 
-// Node Parent MLL 1
 struct ElmMakanan {
     string namaMakanan;
-    int waktuMasak;       // Dalam satuan menit
     ElmRelasi* firstRelasi;
     ElmMakanan* next;
 };
@@ -40,6 +37,6 @@ void deleteBahanLintasMLL(ListMakanan &LM, ListKategori &LK, string namaBahan);
 
 bool isBahanDiKategori(ElmKategori* kat, ElmBahan* targetBahan);
 void cariMakananBobotKategoriTerbesar(ListMakanan LM, ListKategori LK, string namaKategori);
-void cariMakananBobotKategoriTerkecil(ListMakanan LM, ListKategori LK, string namaKategori);
+x
 void init(ListMakanan &LM, ListKategori &LK);
 #endif // RESEPMAKANAN_H_INCLUDED

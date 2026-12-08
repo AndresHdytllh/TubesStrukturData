@@ -4,14 +4,14 @@ using namespace std;
 #include <iostream>
 
 struct ElmBahan {
-    string namaBahan;     // Contoh: "Telur Ayam", "Brokoli"
-    string satuanDasar;   // Contoh: "butir", "100gr"
-    float nilaiMakro;     // Gram nutrisi utama sesuai kategori induknya
+    string namaBahan;
+    string satuanDasar;
+    float nilaiMakro;
     ElmBahan* next;
 };
 
 struct ElmKategori {
-    string namaKategori;  // Contoh: "Karbohidrat", "Protein", "Serat"
+    string namaKategori;
     ElmBahan* firstBahan;
     ElmKategori* next;
 };
