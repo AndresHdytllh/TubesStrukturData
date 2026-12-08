@@ -32,6 +32,8 @@
 			<Add option="-Wall" />
 			<Add option="-fexceptions" />
 		</Compiler>
+		<Unit filename="kategori.cpp" />
+		<Unit filename="kategori.h" />
 		<Unit filename="main.cpp" />
 		<Unit filename="resepmakanan.cpp" />
 		<Unit filename="resepmakanan.h" />
